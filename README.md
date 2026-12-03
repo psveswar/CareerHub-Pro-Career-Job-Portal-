@@ -29,12 +29,12 @@ Recruiters can also use the interface to post new job opportunities.
 
 ## Project Structure
 
-```text
+
 CareerHub-Pro/
 ├── index.html
 ├── README.md
 └── screenshots/
-```
+
 
 ## How to Run
 
@@ -52,8 +52,4 @@ This is a front-end demonstration project. Job listings and application data are
 
 ## Author
 
-Your Name
-
-## License
-
-This project is open-source and available under the MIT License.
+Eswar

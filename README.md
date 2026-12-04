@@ -29,12 +29,11 @@ Recruiters can also use the interface to post new job opportunities.
 
 ## Project Structure
 
-'''text
 CareerHub-Pro/
 ├── index.html
 ├── README.md
 └── screenshots/
-'''
+
 
 ## How to Run
 
